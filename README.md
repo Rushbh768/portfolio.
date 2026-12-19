@@ -9,6 +9,7 @@ My portfolio site: https://clever-dasik-df8795.netlify.app
 | `index.html` | Home: intro, my work, my path, skills, contact |
 | `health-insurance/` | My work at PolicyBazaar: health insurance platform |
 | `ericsson/` | My work at Ericsson: cloud platform and release pipelines |
+| `thesis/` | My MSc thesis at TIAS: guided vs gamified onboarding |
 | `deliverect/` | AI product operations at Deliverect |
 | `case-study/` | Case study: first-time guest experience |
 | `gtm-central/` | GTM Central clickable prototype |

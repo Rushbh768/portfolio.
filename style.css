@@ -13,7 +13,7 @@ header nav{display:flex;gap:20px;flex-wrap:wrap}
 header nav a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500}
 header nav a:hover,header nav a.on{color:var(--g)}
 .flags{line-height:0}
-.accent{height:6px;background:linear-gradient(90deg,#C8C1FF,#B9DCFF,#B8EED6,#FFE1B0,#FFC6D3)}
+.accent{height:3px;background:linear-gradient(90deg,#DDD9FF,#D9E7FF)}
 
 .kick{font-family:'DM Sans',sans-serif;font-weight:700;color:var(--b);font-size:19px;margin:0 0 10px}
 h1{font-size:clamp(32px,5vw,48px);line-height:1.12;margin:0 0 16px;letter-spacing:-.02em}
