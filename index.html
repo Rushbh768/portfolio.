@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hallway · a move-out marketplace for students · Rushali Bhattarai</title>
-<meta name="description" content="Hallway, a product concept: students give away or sell what they leave behind to other students a bike ride away.">
+<title>Cloud platform and release pipelines at Ericsson · Rushali Bhattarai</title>
+<meta name="description" content="My work at Ericsson: a Docker and Kubernetes microservices platform for Telstra, and Jenkins pipelines that automated build, test and deploy.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Mukta:wght@500;700&display=swap" rel="stylesheet">
@@ -15,388 +15,206 @@ header .lft{display:flex;align-items:center;gap:14px}
 header .back{display:inline-flex;align-items:center;gap:6px;background:var(--gl);color:var(--gd);text-decoration:none;font-weight:700;font-size:14px;padding:7px 14px;border-radius:99px}
 header .back:hover{background:var(--g);color:#fff}
 @media(max-width:700px){header .lft .nm{display:none}header nav{display:none}}
-:root{--h:#2E7D5B;--hl:#EAF5EF}
-.hero{padding:44px 0 40px;display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:center}
-.hero h1{font-size:clamp(44px,7vw,72px);margin-bottom:10px}.hero h1 span{color:var(--h)}
-.meta{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 20px;margin:0 0 24px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+:root{--e:#0B5CAD;--el:#E8F1FB;--d:#0d1b2e}
+.hero{padding:44px 0 40px;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.hero h1 span{color:var(--e)}
+.meta{display:grid;grid-template-columns:repeat(2,1fr);gap:12px 20px;margin:0 0 22px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .meta span{display:block;font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em;font-weight:700}
 .meta b{font-weight:500;font-size:15px}
-.jump{display:flex;flex-wrap:wrap;gap:8px}
-.jump a{background:#fff;border:1px solid var(--line);border-radius:99px;padding:5px 13px;font-size:14px;color:var(--ink);text-decoration:none}
-.jump a:hover{border-color:var(--h)}
-.phone{width:290px;margin:0 auto;background:#1f1b19;border-radius:38px;padding:12px;box-shadow:0 30px 60px -30px rgba(42,36,33,.6);transform:rotate(2deg)}
-.scr{background:#fff;border-radius:28px;overflow:hidden;padding:18px 14px 16px}
-.scr .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
-.scr .top b{font-size:18px}.scr .top small{font-size:11px;color:var(--mute)}
-.it{display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
-.it .th{width:44px;height:44px;border-radius:10px;background:var(--soft);display:grid;place-items:center;font-size:22px}
-.it b{display:block;font-size:13.5px;line-height:1.25}.it span{font-size:11.5px;color:var(--mute)}
-.it em{font-style:normal;font-size:11px;font-weight:700;border-radius:99px;padding:3px 9px;background:var(--hl);color:var(--h)}
-.it em.p{background:var(--bl);color:var(--b)}
-.code{margin-top:12px;background:var(--h);color:#fff;border-radius:16px;padding:12px;text-align:center}
-.code small{display:block;font-size:11px;opacity:.85}.code b{font-size:34px;letter-spacing:.25em;line-height:1.2}
-.code span{display:block;font-size:11px;opacity:.85}
+.chips2{display:flex;flex-wrap:wrap;gap:8px}
+.chips2 span{display:inline-flex;gap:6px;align-items:center;background:var(--el);color:var(--e);border-radius:99px;padding:5px 12px;font-size:14px;font-weight:700}
+/* terminal */
+.term{background:var(--d);border-radius:16px;box-shadow:0 30px 60px -30px rgba(13,27,46,.7);overflow:hidden;font:13px/1.65 ui-monospace,SFMono-Regular,Menlo,monospace;color:#cfe0f5}
+.term .tb{display:flex;gap:6px;padding:10px 12px;background:#15263d}
+.term .tb i{width:10px;height:10px;border-radius:50%;background:#ff5f57}.term .tb i:nth-child(2){background:#febc2e}.term .tb i:nth-child(3){background:#28c840}
+.term .tb span{margin-left:10px;color:#7f97b5;font-size:12px}
+.term pre{margin:0;padding:16px 18px;white-space:pre-wrap}
+.term .ln{opacity:0;animation:tl .3s forwards}
+.term .g{color:#6ee7a8}.term .y{color:#f5d36b}.term .c{color:#7fb5ff}.term .m{color:#7f97b5}
+@keyframes tl{to{opacity:1}}
+.cur{display:inline-block;width:8px;height:15px;background:#cfe0f5;vertical-align:-2px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
 .head{max-width:640px;margin-bottom:28px}
 .vis{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 18px 40px -28px rgba(42,36,33,.4)}
-.g2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.lbl{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:700;margin-bottom:12px;display:block}
-.sum{text-align:center;padding:22px 16px}
-.sum .e{font-size:38px;line-height:1;margin-bottom:10px}
-.sum b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--h);margin-bottom:6px}
-.sum p{margin:0;font-size:15px;color:var(--mute);line-height:1.45}
-.paths{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.path{border-radius:18px;padding:22px;text-align:center}
-.path.l{background:var(--gl)}.path.a{background:var(--bl)}
-.path h3{margin-bottom:14px}
-.row{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
-.bub{background:#fff;border-radius:14px;padding:12px 10px;min-width:86px;box-shadow:0 6px 16px -10px rgba(0,0,0,.3)}
-.bub i{display:block;font-style:normal;font-size:30px;line-height:1.1}
-.bub span{font-size:12.5px;font-weight:500}
-.ar{font-size:20px;color:var(--mute)}
-.bad{outline:2px dashed var(--g)}
-.facts{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px;justify-content:center}
-.facts span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px}
-.num{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
-.num b{display:block;font-size:34px;line-height:1.05;color:var(--h);letter-spacing:-.02em}
-.num span{display:block;font-size:14.5px;color:var(--mute);margin-top:6px;line-height:1.4}
-.num small{display:inline-block;margin-top:10px;font-size:11.5px;font-weight:700;background:var(--soft);border-radius:99px;padding:2px 9px;color:var(--mute)}
-.num.est{border-style:dashed;border-width:2px;background:transparent}.num.est b{color:var(--b)}
-.net svg{width:100%;height:auto}
-.n-fill{fill:var(--soft);stroke:#cdbfb1;stroke-width:1.5}
-.n-text{font:600 12px 'DM Sans',sans-serif;fill:var(--ink)}
-.n-dash{stroke:#cdbfb1;stroke-width:2;stroke-dasharray:5 6}
-.n-x{font:700 20px 'DM Sans',sans-serif;fill:var(--g)}
-.n-line{stroke:var(--h);stroke-width:3}
-.n-hub{fill:var(--h)}
-.n-hubt{font:700 13px 'DM Sans',sans-serif;fill:#fff}
-.after{border-color:var(--h);box-shadow:0 0 0 3px var(--hl)}
-.cap{margin:12px 0 0;font-size:15px;color:var(--mute);text-align:center}
-.rings{display:grid;grid-template-columns:300px 1fr;gap:30px;align-items:center;margin-top:24px}
-.rg{position:relative;width:280px;height:280px;margin:0 auto}
-.rg div{position:absolute;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;justify-content:center;font-size:12.5px;font-weight:700}
-.rg .r3{width:280px;height:280px;background:#f3f6fb;color:var(--b);padding-top:12px}
-.rg .r2{width:190px;height:190px;background:#dff0e7;color:var(--h);padding-top:12px}
-.rg .r1{width:96px;height:96px;background:var(--h);color:#fff;align-items:center;text-align:center;line-height:1.2}
-.rl{display:grid;gap:12px}
-.rl div{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
-.rl i{font-style:normal;font-size:24px;text-align:center}
-.rl b{display:block;font-size:15px}.rl span{font-size:14px;color:var(--mute)}
-.per{text-align:center;padding:26px 20px}
-.av{width:78px;height:78px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font-size:38px}
-.per h3{margin-bottom:2px}.per .who{font-size:14px;color:var(--mute);margin:0 0 14px}
-.per q{display:block;font-size:16px;font-style:italic;background:var(--soft);border-radius:12px;padding:12px;margin-bottom:14px;quotes:"“" "”"}
-.per .wn{text-align:left;font-size:14.5px;display:grid;gap:6px}
-.per .wn div{display:flex;gap:8px}.per .wn i{font-style:normal}
-.jr{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
-.js{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 10px;text-align:center}
-.js small{display:block;font-size:11.5px;font-weight:700;color:var(--mute);letter-spacing:.04em}
-.js b{display:block;font-size:15px;margin:2px 0 8px}
-.js .f{font-size:34px;line-height:1}
-.js .fl{display:block;font-size:12.5px;font-weight:700;margin:4px 0 8px}
-.js p{margin:0;font-size:12.5px;color:var(--mute);line-height:1.35}
-.js.op{background:var(--gl);border-color:transparent}
-.mood{margin:0 0 10px}
-.mood svg{width:100%;height:60px;display:block}
-.pills4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:26px}
-.pl{background:var(--hl);border-radius:14px;padding:16px}
-.pl i{font-style:normal;font-size:24px}.pl b{display:block;font-size:15.5px;margin:6px 0 2px}.pl span{font-size:13.5px;color:var(--mute);line-height:1.4;display:block}
-.steps{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
-.st{text-align:center;position:relative}
-.st .c{width:62px;height:62px;border-radius:50%;margin:0 auto 10px;background:#fff;border:2px solid var(--h);display:grid;place-items:center;font-size:26px;position:relative;z-index:1}
-.st:not(:last-child)::after{content:"";position:absolute;top:31px;left:calc(50% + 34px);right:calc(-50% + 34px);border-top:2px dashed #b8d8c7}
-.st small{display:block;font-size:11px;font-weight:700;color:var(--h);text-transform:uppercase;letter-spacing:.05em}
-.st b{display:block;font-size:15px}.st span{display:block;font-size:12.5px;color:var(--mute);line-height:1.35;margin-top:2px}
-.lad{display:grid;gap:8px}
-.ls{display:grid;grid-template-columns:110px 46px 1fr;gap:12px;align-items:center;border-radius:14px;padding:12px 16px;color:#fff}
-.ls small{font-size:12px;font-weight:700;opacity:.9}.ls i{font-style:normal;font-size:24px;text-align:center}
-.ls b{display:block;font-size:15px}.ls span{font-size:13px;opacity:.9}
-.bars{display:grid;gap:10px}
-.br{display:grid;grid-template-columns:190px 1fr 70px;gap:12px;align-items:center;font-size:14.5px}
-.br .t{height:24px;background:var(--soft);border-radius:6px;overflow:hidden}
-.br .t div{height:100%;border-radius:6px;transform-origin:left;transform:scaleX(0);transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
-.in .br .t div{transform:scaleX(1)}
-.br b{text-align:right}
-.o{background:var(--b)}.s{background:var(--h)}.cc{background:var(--y)}
-.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13.5px;color:var(--mute);margin-bottom:16px}
-.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
-.split{display:flex;height:34px;border-radius:10px;overflow:hidden;margin:18px 0 6px;font-size:13px;font-weight:700;color:#fff}
-.split div{display:grid;place-items:center}
-.grow{display:flex;align-items:flex-end;justify-content:space-around;gap:16px;text-align:center;padding-top:10px}
-.grow .ci{border-radius:50%;background:var(--hl);border:2px solid var(--h);display:grid;place-items:center;margin:0 auto 10px;font-weight:700;color:var(--h)}
-.grow b{display:block;font-size:15px}.grow span{font-size:13px;color:var(--mute)}
-.mt{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
-.mt .ring{width:84px;height:84px;margin:0 auto 10px;display:block}
-.mt b{display:block;font-size:22px;color:var(--h)}.mt span{font-size:13.5px;color:var(--mute);line-height:1.35;display:block}
-.ns{background:var(--h);color:#fff;border-radius:18px;padding:22px 26px;display:flex;gap:18px;align-items:center;margin-bottom:20px}
-.ns i{font-style:normal;font-size:40px}.ns small{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;opacity:.85}
-.ns b{display:block;font-size:22px;line-height:1.25}
-.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;position:relative}
-.tl::before{content:"";position:absolute;left:4%;right:4%;top:15px;border-top:3px solid #b8d8c7}
-.ph{position:relative;padding-top:38px}
-.ph::before{content:"";position:absolute;top:6px;left:18px;width:20px;height:20px;border-radius:50%;background:#fff;border:4px solid var(--h)}
-.ph.now::before{background:var(--h)}
-.ph .bx{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;height:100%}
-.ph small{font-size:12px;font-weight:700;color:var(--mute)}.ph b{display:block;font-size:16px;margin:2px 0 8px}
-.ph .go{font-size:13.5px;background:var(--hl);color:var(--h);border-radius:10px;padding:8px 10px;font-weight:500}
+.tile{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;text-align:center}
+.tile i{font-style:normal;font-size:34px;display:block;line-height:1;margin-bottom:10px}
+.tile b{display:block;font-size:24px;color:var(--e);line-height:1.15}
+.tile span{display:block;font-size:14.5px;color:var(--mute);margin-top:6px;line-height:1.4}
+/* architecture */
+.arch{display:grid;grid-template-columns:120px 40px 130px 40px 1fr;align-items:center;gap:0}
+.node{background:var(--el);border-radius:14px;padding:14px 8px;text-align:center;font-size:13.5px;font-weight:700;color:var(--e)}
+.node i{display:block;font-style:normal;font-size:28px;margin-bottom:4px}
+.flow{height:3px;background:repeating-linear-gradient(90deg,var(--e) 0 8px,transparent 8px 14px);background-size:28px 3px;animation:fl 1s linear infinite;position:relative}
+.flow::after{content:"";position:absolute;right:-2px;top:-5px;border:6px solid transparent;border-left:8px solid var(--e)}
+@keyframes fl{to{background-position:28px 0}}
+.k8s{border:2px dashed #9cc0e8;border-radius:18px;padding:16px;position:relative;background:#f7fbff}
+.k8s .lab{position:absolute;top:-12px;left:14px;background:#fff;padding:0 8px;font-size:12.5px;font-weight:700;color:var(--e)}
+.svcs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.svc{background:#fff;border:1px solid #d6e5f6;border-radius:12px;padding:10px;text-align:center}
+.svc b{display:block;font-size:12.5px;margin-bottom:6px}
+.pods{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;min-height:22px}
+.pod{width:20px;height:20px;border-radius:6px;background:var(--e);box-shadow:inset 0 -3px 0 rgba(0,0,0,.2)}
+.pod.new{background:#2E9E5B;animation:pp 2.6s ease-in-out infinite}
+@keyframes pp{0%,30%{opacity:0;transform:scale(.3)}45%,85%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(.3)}}
+.legend2{display:flex;gap:16px;flex-wrap:wrap;margin-top:14px;font-size:13px;color:var(--mute)}
+.legend2 i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--e)}.legend2 i.n{background:#2E9E5B}
+.explain{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.ex{background:var(--soft);border-radius:14px;padding:16px}
+.ex i{font-style:normal;font-size:26px}.ex b{display:block;font-size:16px;margin:6px 0 2px}.ex span{font-size:14px;color:var(--mute);line-height:1.45;display:block}
+.ex em{display:block;font-style:normal;font-size:13px;margin-top:8px;background:#fff;border-radius:10px;padding:8px 10px;color:var(--ink)}
+/* pipeline */
+.pipe{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;position:relative}
+.ps{text-align:center;position:relative}
+.ps .c{width:64px;height:64px;border-radius:18px;margin:0 auto 10px;background:#fff;border:2px solid #cfdff2;display:grid;place-items:center;font-size:27px;position:relative;z-index:1;transition:all .3s}
+.ps.on .c{border-color:var(--e);background:var(--el);transform:translateY(-4px);box-shadow:0 10px 20px -10px rgba(11,92,173,.6)}
+.ps.ok .c{border-color:#2E9E5B;background:#EAF5EF}
+.ps:not(:last-child)::after{content:"";position:absolute;top:32px;left:calc(50% + 36px);right:calc(-50% + 36px);border-top:2px dashed #cfdff2}
+.ps b{display:block;font-size:14.5px}.ps span{display:block;font-size:12.5px;color:var(--mute);line-height:1.35;margin-top:2px}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.ba div{border-radius:14px;padding:16px}
+.ba .b1{background:var(--gl)}.ba .b2{background:#EAF5EF}
+.ba small{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.ba .b1 small{color:var(--gd)}.ba .b2 small{color:#2E7D5B}
+.ba p{margin:6px 0 0;font-size:15px}
+/* env */
+.envs{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center}
+.env{border-radius:14px;padding:14px 18px;text-align:center;min-width:150px}
+.env i{display:block;font-style:normal;font-size:26px}.env b{display:block;font-size:15px}.env span{font-size:13px;color:var(--mute)}
+.env.t{background:#fff7e0;outline:3px solid var(--y)}
+.arr{font-size:22px;color:var(--mute)}
+/* lessons */
 .lr{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
 .lr i{font-style:normal;font-size:30px}.lr b{display:block;font-size:17px;margin:8px 0 4px}.lr p{margin:0;font-size:15px;color:var(--mute)}
-details{margin-top:28px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px}
-details summary{cursor:pointer;font-weight:700}
-details ul{columns:2;font-size:14px;color:var(--mute);margin:12px 0 0;padding-left:18px}
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.br .t div{transform:none}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.flow,.pod.new,.cur,.term .ln{animation:none;opacity:1}}
 @media(max-width:860px){
-  .hero,.g2,.paths,.rings{grid-template-columns:1fr!important}
-  .g3,.g4,.pills4{grid-template-columns:1fr 1fr}
-  .jr,.steps{grid-template-columns:repeat(3,1fr);row-gap:22px}
-  .st::after{display:none}
-  .mood{display:none}
-  .tl{grid-template-columns:1fr 1fr}.tl::before{display:none}
-  .br{grid-template-columns:130px 1fr 60px;font-size:13px}
-  .meta{grid-template-columns:1fr 1fr}
-  details ul{columns:1}
+  .hero{grid-template-columns:1fr}
+  .g3,.explain{grid-template-columns:1fr}
+  .arch{grid-template-columns:1fr;gap:10px;justify-items:stretch}
+  .flow{width:3px;height:26px;margin:0 auto;background:repeating-linear-gradient(180deg,var(--e) 0 8px,transparent 8px 14px)}
+  .flow::after{right:-6px;top:auto;bottom:-10px;border:6px solid transparent;border-top:8px solid var(--e)}
+  .pipe{grid-template-columns:repeat(3,1fr);row-gap:22px}.ps::after{display:none}
+  .ba{grid-template-columns:1fr}
+  .arr{transform:rotate(90deg)}
 }
-@media(max-width:520px){.g3,.g4,.pills4,.tl{grid-template-columns:1fr}.jr,.steps{grid-template-columns:1fr 1fr}.ls{grid-template-columns:70px 32px 1fr;padding:10px 12px;margin-left:0!important}.br{grid-template-columns:105px 1fr 52px}.grow{gap:6px}}
+@media(max-width:520px){.svcs{grid-template-columns:1fr 1fr}.pipe{grid-template-columns:1fr 1fr}.meta{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><div class="lft"><a class="back" href="../beyond-work/">← Back</a><a class="name nm" href="../" style="font-weight:700;color:var(--ink);text-decoration:none">Rushali Bhattarai</a></div>
-<nav><a href="#problem">Problem</a><a href="#insight">Idea</a><a href="#users">Users</a><a href="#solution">Solution</a><a href="#revenue">Revenue</a><a href="#plan">Plan</a></nav></div></header>
+<header><div class="wrap"><div class="lft"><a class="back" href="../">← Portfolio</a><a class="name nm" href="../" style="font-weight:700;color:var(--ink);text-decoration:none">Rushali Bhattarai</a></div>
+<nav><a href="#platform">Platform</a><a href="#pipeline">Pipeline</a><a href="#testing">Testing</a><a href="#learned">What I learned</a></nav></div></header>
 <div class="flags" aria-hidden="true"><svg width="100%" height="42"><defs><pattern id="pf" width="200" height="42" patternUnits="userSpaceOnUse"><path d="M0 4 Q100 22 200 4" stroke="#8c7b6b" stroke-width="1.5" fill="none"/><polygon points="6,7.2 34,7.2 20,33.2" fill="#1E5BC6"/><polygon points="46,11.6 74,11.6 60,37.6" fill="#F3F0EA"/><polygon points="86,13 114,13 100,39" fill="#D7263D"/><polygon points="126,11.6 154,11.6 140,37.6" fill="#2E9E5B"/><polygon points="166,7.2 194,7.2 180,33.2" fill="#F4B400"/></pattern></defs><rect width="100%" height="42" fill="url(#pf)"/></svg></div>
 
 <main>
 <div class="wrap hero">
   <div>
-    <p class="kick">Personal project · Product concept · Nov 2026</p>
-    <h1>Hall<span>way</span></h1>
-    <p class="lead">Students moving out give away or sell their stuff to students moving in, a short bike ride away.</p>
+    <p class="kick">My work at Ericsson · Software Developer, DevOps</p>
+    <h1>Keeping a telecom platform <span>running 24/7</span></h1>
+    <p class="lead">I built and looked after the cloud platform and release pipelines behind services for Telstra, a telecom operator in Australia.</p>
     <div class="meta">
-      <div><span>My role</span><b>Product manager (solo)</b></div>
-      <div><span>Market</span><b>Student housing, NL</b></div>
-      <div><span>Stage</span><b>Discovery, before pilot</b></div>
+      <div><span>My role</span><b>Software Developer (DevOps)</b></div>
+      <div><span>Company</span><b>Ericsson, India</b></div>
+      <div><span>When</span><b>Aug 2020 to Feb 2022</b></div>
+      <div><span>Client</span><b>Telstra, Australia</b></div>
     </div>
-    <div class="jump"><a href="#problem">🗑️ Problem</a><a href="#market">📊 Market</a><a href="#insight">🕸️ Idea</a><a href="#users">👥 Users</a><a href="#solution">📱 Solution</a><a href="#ladder">🪜 Fallback</a><a href="#revenue">💶 Revenue</a><a href="#metrics">🎯 Metrics</a><a href="#plan">🗓️ Plan</a></div>
+    <div class="chips2"><span>🐳 Docker</span><span>☸️ Kubernetes</span><span>🔧 Jenkins</span><span>🧩 Microservices</span></div>
   </div>
-  <div class="phone" role="img" aria-label="Illustrative app screen: items near you and a pickup code">
-    <div class="scr">
-      <div class="top"><b>Near you</b><small>≤ 15 min by bike · 148 items</small></div>
-      <div class="it"><div class="th">💡</div><div><b>Desk lamp, warm light</b><span>Your building · fits on a bike</span></div><em>FREE</em></div>
-      <div class="it"><div class="th">🍚</div><div><b>Rice cooker, 1.5 L</b><span>1.2 km · 5 min</span></div><em class="p">€8</em></div>
-      <div class="it"><div class="th">🪑</div><div><b>White desk, 120 cm</b><span>3.4 km · cargo bike</span></div><em class="p">€15</em></div>
-      <div class="code"><small>Reserved · €1 hold paid</small><b>4817</b><span>Show this code at pickup, 18:00–20:00</span></div>
-    </div>
+  <div class="term" role="img" aria-label="Illustration of a pipeline running in a terminal">
+    <div class="tb"><i></i><i></i><i></i><span>release pipeline</span></div>
+<pre><span class="ln" style="animation-delay:.2s"><span class="m">$</span> git push origin main</span>
+<span class="ln" style="animation-delay:.7s"><span class="c">▸ Jenkins</span> build started</span>
+<span class="ln" style="animation-delay:1.2s"><span class="g">✓</span> build passed</span>
+<span class="ln" style="animation-delay:1.7s"><span class="g">✓</span> tests passed</span>
+<span class="ln" style="animation-delay:2.2s"><span class="c">▸ docker</span> image ready</span>
+<span class="ln" style="animation-delay:2.7s"><span class="c">▸ kubectl</span> rolling out 3 copies</span>
+<span class="ln" style="animation-delay:3.2s"><span class="g">✓</span> service live · <span class="y">no downtime</span></span>
+<span class="ln" style="animation-delay:3.6s"><span class="m">$</span> <span class="cur"></span></span></pre>
+    <p class="m" style="margin:0;padding:0 18px 12px;font-size:11px;color:#7f97b5">Illustration, not real output</p>
   </div>
 </div>
 
 <section class="alt"><div class="wrap">
-  <div class="g4">
-    <div class="vis sum"><div class="e">🗑️</div><b>Problem</b><p>Leavers throw away usable things. Arrivers buy the same things new.</p></div>
-    <div class="vis sum"><div class="e">💬</div><b>Insight</b><p>Every house trades in its own WhatsApp group. The groups never connect.</p></div>
-    <div class="vis sum"><div class="e">🚲</div><b>Solution</b><p>One students-only feed for the city, sorted by bike time.</p></div>
-    <div class="vis sum"><div class="e">🏢</div><b>Business</b><p>Housing operators pay per room. Holds and packs add the rest.</p></div>
-  </div>
-</div></section>
-
-<section id="problem"><div class="wrap">
-  <div class="head"><span class="step">1 · Problem</span><h2>Move-out day turns good stuff into waste</h2><p class="sub">Two students, a few weeks and a bike ride apart, who never meet.</p></div>
-  <div class="paths">
-    <div class="path l"><h3>🎓 The leaver, in June</h3>
-      <div class="row"><div class="bub"><i>📚</i><span>Exams</span></div><span class="ar">+</span><div class="bub"><i>📦</i><span>Packing</span></div><span class="ar">→</span><div class="bub bad"><i>🗑️</i><span>Lamp in the bin</span></div></div>
-    </div>
-    <div class="path a"><h3>🧳 The arriver, in August</h3>
-      <div class="row"><div class="bub"><i>✈️</i><span>2 suitcases</span></div><span class="ar">+</span><div class="bub"><i>🛏️</i><span>Empty room</span></div><span class="ar">→</span><div class="bub bad"><i>🛒</i><span>Buys it new</span></div></div>
-    </div>
-  </div>
-  <div class="facts"><span>🚮 Rotterdam: bulky waste on the street, dozens of fines in one day</span><span>♻️ Groningen: reuse containers piloted at student buildings</span></div>
-</div></section>
-
-<section id="market" class="alt"><div class="wrap">
-  <div class="head"><span class="step">2 · Market</span><h2>How big is it?</h2><p class="sub">Solid boxes are published figures. Dashed boxes are my estimates.</p></div>
   <div class="g3">
-    <div class="num reveal"><b>391,000+</b><span>students live away from home</span><small>Kences / LMS</small></div>
-    <div class="num reveal"><b>~52,000</b><span>new international students a year, most in August</span><small>Nuffic</small></div>
-    <div class="num reveal"><b>50%</b><span>rent from private landlords, not big student buildings</span><small>Kences</small></div>
-    <div class="num reveal"><b>129,764</b><span>international students, first drop in 20 years</span><small>Nuffic 2025/26</small></div>
-    <div class="num est reveal"><b>120–200k</b><span>move-outs a year, if 30–50% of students move</span><small>My estimate</small></div>
-    <div class="num est reveal"><b>0.6–2M</b><span>usable items leave student rooms a year, at 5–10 per move</span><small>My estimate</small></div>
+    <div class="tile reveal"><i>🕐</i><b>24/7</b><span>availability for the telecom services</span></div>
+    <div class="tile reveal"><i>🧩</i><b>Microservices</b><span>small services on Docker and Kubernetes</span></div>
+    <div class="tile reveal"><i>🤖</i><b>Automated</b><span>build, test and deploy with Jenkins</span></div>
   </div>
 </div></section>
 
-<section id="insight"><div class="wrap">
-  <div class="head"><span class="step">3 · The idea</span><h2>Join every student WhatsApp group into one network</h2><p class="sub">Students already trade. Hallway connects the islands, sorted by how far you'd bike.</p></div>
-  <div class="g2 net">
-    <div class="vis"><span class="lbl">Today: islands</span>
-      <svg viewBox="0 0 400 220" role="img" aria-label="Four separate groups with no connections">
-        <circle class="n-fill" cx="80" cy="60" r="40"/><text class="n-text" x="80" y="56" text-anchor="middle">Student</text><text class="n-text" x="80" y="72" text-anchor="middle">building</text>
-        <circle class="n-fill" cx="320" cy="60" r="40"/><text class="n-text" x="320" y="56" text-anchor="middle">Shared</text><text class="n-text" x="320" y="72" text-anchor="middle">house</text>
-        <circle class="n-fill" cx="80" cy="160" r="40"/><text class="n-text" x="80" y="156" text-anchor="middle">Shared</text><text class="n-text" x="80" y="172" text-anchor="middle">house</text>
-        <circle class="n-fill" cx="320" cy="160" r="40"/><text class="n-text" x="320" y="156" text-anchor="middle">Student</text><text class="n-text" x="320" y="172" text-anchor="middle">building</text>
-        <line class="n-dash" x1="124" y1="60" x2="276" y2="60"/><text class="n-x" x="200" y="55" text-anchor="middle">×</text>
-        <line class="n-dash" x1="124" y1="160" x2="276" y2="160"/><text class="n-x" x="200" y="155" text-anchor="middle">×</text>
-      </svg>
-      <p class="cap">A spare desk never reaches the student 2 km away.</p>
-    </div>
-    <div class="vis after"><span class="lbl" style="color:var(--h)">With Hallway: one city feed</span>
-      <svg viewBox="0 0 400 220" role="img" aria-label="All homes connected through one Hallway feed">
-        <line class="n-line" x1="200" y1="110" x2="80" y2="60"/><line class="n-line" x1="200" y1="110" x2="320" y2="60"/><line class="n-line" x1="200" y1="110" x2="80" y2="160"/><line class="n-line" x1="200" y1="110" x2="320" y2="160"/>
-        <circle class="n-fill" cx="80" cy="60" r="36"/><text class="n-text" x="80" y="56" text-anchor="middle">Student</text><text class="n-text" x="80" y="72" text-anchor="middle">building</text>
-        <circle class="n-fill" cx="320" cy="60" r="36"/><text class="n-text" x="320" y="56" text-anchor="middle">Shared</text><text class="n-text" x="320" y="72" text-anchor="middle">house</text>
-        <circle class="n-fill" cx="80" cy="160" r="36"/><text class="n-text" x="80" y="156" text-anchor="middle">Shared</text><text class="n-text" x="80" y="172" text-anchor="middle">house</text>
-        <circle class="n-fill" cx="320" cy="160" r="36"/><text class="n-text" x="320" y="156" text-anchor="middle">Student</text><text class="n-text" x="320" y="172" text-anchor="middle">building</text>
-        <circle class="n-hub" cx="200" cy="110" r="44"/><text class="n-hubt" x="200" y="106" text-anchor="middle">Hallway</text><text class="n-hubt" x="200" y="122" text-anchor="middle">city feed</text>
-      </svg>
-      <p class="cap">Every home within a bike ride sees every item.</p>
-    </div>
-  </div>
-  <div class="rings">
-    <div class="rg" role="img" aria-label="Three distance rings"><div class="r3">Whole city</div><div class="r2">≤ 15 min by bike</div><div class="r1">Your<br>building</div></div>
-    <div class="rl">
-      <div><i>🚶</i><p style="margin:0"><b>Same building or street</b><span>Walk over. Anything, even furniture.</span></p></div>
-      <div><i>🚲</i><p style="margin:0"><b>Up to 15 minutes by bike</b><span>Lamps, pans, bedding. Big items with a cargo bike.</span></p></div>
-      <div><i>🏙️</i><p style="margin:0"><b>The whole city</b><span>Valuable or rare items worth the trip.</span></p></div>
-    </div>
-  </div>
-</div></section>
-
-<section id="users" class="alt"><div class="wrap">
-  <div class="head"><span class="step">4 · Users</span><h2>Three sides of the same city</h2><p class="sub">Early personas from desk research, to confirm in interviews.</p></div>
-  <div class="g3">
-    <div class="vis per reveal"><div class="av" style="background:var(--gl)">🎓</div><h3>The Leaver</h3><p class="who">Master's student, contract ends 31 Jan</p><q>I'd give it away for free if someone would just come and take it.</q>
-      <div class="wn"><div><i>✅</i>Empty the room fast, waste nothing</div><div><i>⚠️</i>Exams, buried posts, no-shows</div></div></div>
-    <div class="vis per reveal"><div class="av" style="background:var(--bl)">🧳</div><h3>The Arriver</h3><p class="who">New international student</p><q>I spent my first week in IKEA queues.</q>
-      <div class="wn"><div><i>✅</i>Pans, lamp, bedding, a chair</div><div><i>⚠️</i>Tight budget, only a bike, no Dutch</div></div></div>
-    <div class="vis per reveal"><div class="av" style="background:var(--hl)">🏢</div><h3>The Operator</h3><p class="who">Community manager, 600 rooms</p><q>Every summer we fill containers with things that still work.</q>
-      <div class="wn"><div><i>✅</i>Empty rooms, a sustainability story</div><div><i>⚠️</i>Clean-out and bulky-waste costs</div></div></div>
-  </div>
-
-  <h3 style="margin:44px 0 6px">The leaver's last three weeks today</h3>
-  <p class="note" style="margin:0 0 16px">How they feel at each step. The last step is the operator's.</p>
-  <div class="mood" aria-hidden="true">
-    <svg viewBox="0 0 600 60" preserveAspectRatio="none"><polyline points="50,48 150,40 250,12 350,46 450,24 550,52" fill="none" stroke="var(--g)" stroke-width="3" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>
-  </div>
-  <div class="jr">
-    <div class="js"><small>T−3 WEEKS</small><b>Notice</b><div class="f">😰</div><span class="fl">Stressed</span><p>Exams, flight, no plan for stuff</p></div>
-    <div class="js"><small>T−2 WEEKS</small><b>Sort</b><div class="f">😔</div><span class="fl">Guilty</span><p>Hard to price used things</p></div>
-    <div class="js"><small>T−10 DAYS</small><b>Offer</b><div class="f">🙂</div><span class="fl">Hopeful</span><p>Post gets buried in one group</p></div>
-    <div class="js"><small>T−7 DAYS</small><b>Coordinate</b><div class="f">😤</div><span class="fl">Annoyed</span><p>“Still available?” and no-shows</p></div>
-    <div class="js"><small>T−3 DAYS</small><b>Hand over</b><div class="f">😌</div><span class="fl">Relieved, or let down</span><p>Awkward cash, no record</p></div>
-    <div class="js op"><small>AFTER</small><b>Operator</b><div class="f">😩</div><span class="fl">Frustrated</span><p>Pays to clear leftovers</p></div>
-  </div>
-</div></section>
-
-<section id="solution"><div class="wrap">
-  <div class="head"><span class="step">5 · Solution</span><h2>One network, a €1 hold, a pickup code</h2></div>
-  <div class="pills4">
-    <div class="pl"><i>🎓</i><b>Students only</b><span>University email, checked every year</span></div>
-    <div class="pl"><i>🚲</i><b>Bikeable first</b><span>Your street, then 15 min, then the city</span></div>
-    <div class="pl"><i>🎁</i><b>Free or paid</b><span>Free by default, or set a price</span></div>
-    <div class="pl"><i>💶</i><b>€1 hold</b><span>People show up, no full checkout</span></div>
-  </div>
-  <div class="vis">
-    <span class="lbl">How one item finds a new home</span>
-    <div class="steps">
-      <div class="st"><div class="c">📸</div><small>Leaver</small><b>List</b><span>Photo, price, size, pickup time</span></div>
-      <div class="st"><div class="c">🔎</div><small>Arriver</small><b>Discover</b><span>Browse by bike time</span></div>
-      <div class="st"><div class="c">💶</div><small>Arriver</small><b>Reserve</b><span>€1 hold by iDEAL</span></div>
-      <div class="st"><div class="c">🔢</div><small>Both</small><b>Pick up</b><span>Show the 4-digit code</span></div>
-      <div class="st"><div class="c">✅</div><small>Leaver</small><b>Confirm</b><span>Enters the code</span></div>
-      <div class="st"><div class="c">📊</div><small>System</small><b>Close</b><span>Ratings and impact update</span></div>
-    </div>
-  </div>
-  <div class="g3" style="margin-top:20px">
-    <div class="vis" style="padding:18px"><span class="lbl">If the arriver doesn't show</span>❌ Hold is kept, item goes back on the feed</div>
-    <div class="vis" style="padding:18px"><span class="lbl">If the leaver doesn't show</span>↩️ Arriver gets the €1 back, leaver gets a strike</div>
-    <div class="vis" style="padding:18px"><span class="lbl">If they pay cash instead</span>👍 Fine. The hold was already paid</div>
-  </div>
-</div></section>
-
-<section id="ladder" class="alt"><div class="wrap">
-  <div class="head"><span class="step">6 · Biggest risk</span><h2>What if nobody takes it?</h2><p class="sub">A fallback ladder: each step gives an item another chance before the bin.</p></div>
-  <div class="lad">
-    <div class="ls reveal" style="background:#2E7D5B"><small>T−3 weeks</small><i>🏠</i><p style="margin:0"><b>Own building or street</b><span>Shown first to neighbours</span></p></div>
-    <div class="ls reveal" style="background:#3b8a67;margin-left:4%"><small>T−10 days</small><i>🚲</i><p style="margin:0"><b>Bike ring, then the city</b><span>Shown to every home nearby</span></p></div>
-    <div class="ls reveal" style="background:#4f8f8a;margin-left:8%"><small>T−7 days</small><i>🎁</i><p style="margin:0"><b>Switches to free</b><span>With a "last call" message</span></p></div>
-    <div class="ls reveal" style="background:#35507F;margin-left:12%"><small>Move-out day</small><i>📦</i><p style="margin:0"><b>Item bank</b><span>Stored for arrivers in September</span></p></div>
-    <div class="ls reveal" style="background:#7a5c8e;margin-left:16%"><small>Collection day</small><i>🤝</i><p style="margin:0"><b>Charity or thrift shop</b><span>Picked up on a set day</span></p></div>
-    <div class="ls reveal" style="background:#A5454C;margin-left:20%"><small>Last resort</small><i>🗑️</i><p style="margin:0"><b>Bulky waste</b><span>Only broken items. This share is tracked</span></p></div>
-  </div>
-  <p class="note" style="margin-top:16px">The goal isn't zero waste. It's a rising share of items that avoid the bin.</p>
-</div></section>
-
-<section id="revenue"><div class="wrap">
-  <div class="head"><span class="step">7 · Revenue</span><h2>Who pays, in one student city</h2><p class="sub">My estimates for a city of 30,000 students living away from home. Not results.</p></div>
-  <div class="g2" style="grid-template-columns:1.35fr 1fr">
-    <div class="vis">
-      <div class="legend"><span><i class="o"></i>Operators</span><span><i class="s"></i>Students</span><span><i class="cc"></i>Cities and universities</span></div>
-      <div class="bars">
-        <div class="br"><span>Operator subscriptions</span><div class="t"><div class="o" style="width:100%"></div></div><b>€90k</b></div>
-        <div class="br"><span>City drop-off hubs</span><div class="t"><div class="cc" style="width:22%"></div></div><b>€20k</b></div>
-        <div class="br"><span>€1 holds</span><div class="t"><div class="s" style="width:20.7%"></div></div><b>€18.6k</b></div>
-        <div class="br"><span>Welcome packs</span><div class="t"><div class="s" style="width:20%"></div></div><b>€18k</b></div>
-        <div class="br"><span>University arrival support</span><div class="t"><div class="cc" style="width:11.1%"></div></div><b>€10k</b></div>
-        <div class="br"><span>Collection days</span><div class="t"><div class="o" style="width:11.1%"></div></div><b>€10k</b></div>
-        <div class="br"><span>Listing boosts</span><div class="t"><div class="s" style="width:1.7%"></div></div><b>€1.5k</b></div>
-        <div class="br"><span>Cargo-bike delivery</span><div class="t"><div class="s" style="width:1.6%"></div></div><b>€1.4k</b></div>
+<section id="platform"><div class="wrap">
+  <div class="head"><span class="step">1 · The platform</span><h2>Many small services that never go down</h2><p class="sub">I designed and deployed a microservices platform on Docker and Kubernetes. Here is the idea, simplified.</p></div>
+  <div class="vis reveal">
+    <div class="arch">
+      <div class="node"><i>📱</i>Customers</div>
+      <div class="flow" aria-hidden="true"></div>
+      <div class="node"><i>⚖️</i>Load balancer</div>
+      <div class="flow" aria-hidden="true"></div>
+      <div class="k8s"><span class="lab">☸️ Kubernetes cluster</span>
+        <div class="svcs">
+          <div class="svc"><b>Service A</b><div class="pods"><span class="pod"></span><span class="pod"></span></div></div>
+          <div class="svc"><b>Service B</b><div class="pods"><span class="pod"></span><span class="pod"></span><span class="pod new"></span></div></div>
+          <div class="svc"><b>Service C</b><div class="pods"><span class="pod"></span><span class="pod new" style="animation-delay:.8s"></span></div></div>
+        </div>
       </div>
-      <div class="split"><div class="o" style="width:59%">59%</div><div class="s" style="width:23%">23%</div><div class="cc" style="width:18%">18%</div></div>
-      <p class="note" style="margin:0">About €170,000 a year in total.</p>
     </div>
-    <div class="vis">
-      <span class="lbl">As it grows</span>
-      <div class="grow">
-        <div><div class="ci" style="width:56px;height:56px;font-size:13px">€17k</div><b>Pilot</b><span>~3,000 students</span></div>
-        <div><div class="ci" style="width:90px;height:90px;font-size:16px">€170k</div><b>One city</b><span>~30,000</span></div>
-        <div><div class="ci" style="width:128px;height:128px;font-size:20px">€850k</div><b>Five cities</b><span>~150,000</span></div>
-      </div>
-      <div style="margin-top:22px;background:var(--soft);border-radius:12px;padding:14px;font-size:14.5px">💡 <b>Key learning:</b> the €1 hold earns only about a tenth. It's a trust tool. The real customer is the housing operator.</div>
+    <div class="legend2"><span><i></i>A running copy of a service (in a Docker container)</span><span><i class="n"></i>An extra copy added when it gets busy</span></div>
+  </div>
+  <div class="explain">
+    <div class="ex"><i>🧭</i><b>Service discovery</b><span>Services find each other on their own.</span><em>Like a phone book that updates itself.</em></div>
+    <div class="ex"><i>⚖️</i><b>Load balancing</b><span>Traffic is shared across the copies.</span><em>Like opening more tills at a busy shop.</em></div>
+    <div class="ex"><i>📈</i><b>Auto-scaling</b><span>More copies start when traffic grows.</span><em>Like calling in extra staff on a Friday night.</em></div>
+  </div>
+</div></section>
+
+<section id="pipeline" class="alt"><div class="wrap">
+  <div class="head"><span class="step">2 · The pipeline</span><h2>From code to live, without manual steps</h2><p class="sub">I built and maintained Jenkins pipelines that build, test and deploy every change automatically.</p></div>
+  <div class="vis reveal">
+    <div class="pipe" id="pipe">
+      <div class="ps"><div class="c">💻</div><b>Code pushed</b><span>A developer saves a change</span></div>
+      <div class="ps"><div class="c">🔨</div><b>Build</b><span>Jenkins builds it</span></div>
+      <div class="ps"><div class="c">🧪</div><b>Test</b><span>Tests run on their own</span></div>
+      <div class="ps"><div class="c">🐳</div><b>Package</b><span>A Docker image is made</span></div>
+      <div class="ps"><div class="c">☸️</div><b>Deploy</b><span>Rolled out to Kubernetes</span></div>
+      <div class="ps"><div class="c">✅</div><b>Live</b><span>Customers get it</span></div>
+    </div>
+    <div class="ba">
+      <div class="b1"><small>Without a pipeline</small><p>👋 People run each step by hand. Slow, and easy to make a mistake.</p></div>
+      <div class="b2"><small>With the pipeline</small><p>🤖 Every change goes through the same checks. Less manual work, lower release risk.</p></div>
     </div>
   </div>
 </div></section>
 
-<section id="metrics" class="alt"><div class="wrap">
-  <div class="head"><span class="step">8 · Success</span><h2>What I'd measure in the pilot</h2></div>
-  <div class="ns"><i>⭐</i><div><small>North star</small><b>Items rehomed per city, per move-out season</b></div></div>
-  <div class="g3" id="mts">
-    <div class="mt" data-p="30"><b>30%</b><span>of leavers list at least one item</span></div>
-    <div class="mt" data-p="40"><b>40%</b><span>of listed items get reserved</span></div>
-    <div class="mt" data-p="85"><b>85%</b><span>of reservations end in a pickup</span></div>
-    <div class="mt" data-p="70"><b>70%</b><span>of listed items avoid the bin</span></div>
-    <div class="mt"><div class="ring" style="display:grid;place-items:center;font-size:40px">⏱️</div><b>&lt; 24 h</b><span>from listing to reservation</span></div>
-    <div class="mt"><div class="ring" style="display:grid;place-items:center;font-size:40px">📍</div><b>&lt; 3 km</b><span>typical pickup distance</span></div>
+<section id="testing"><div class="wrap">
+  <div class="head"><span class="step">3 · Testing environment</span><h2>A safe place to try changes first</h2><p class="sub">I also worked on the testing environment, so changes were checked before they reached real customers.</p></div>
+  <div class="envs reveal">
+    <div class="env" style="background:var(--soft)"><i>💻</i><b>Development</b><span>Where code is written</span></div>
+    <div class="arr">→</div>
+    <div class="env t"><i>🧪</i><b>Testing</b><span>Where my work was</span></div>
+    <div class="arr">→</div>
+    <div class="env" style="background:#EAF5EF"><i>🌍</i><b>Live</b><span>Real customers, 24/7</span></div>
   </div>
 </div></section>
 
-<section id="plan"><div class="wrap">
-  <div class="head"><span class="step">9 · Plan</span><h2>Test before building</h2><p class="sub">Each phase ends with a go or stop decision. No app until a manual version works.</p></div>
-  <div class="tl">
-    <div class="ph now"><div class="bx"><small>Dec 2026 · now</small><b>🗣️ Discovery</b><div class="go">Go if an operator confirms a real clean-out cost</div></div></div>
-    <div class="ph"><div class="bx"><small>Jan–Feb 2027</small><b>📝 Manual pilot</b><div class="go">Go if 100+ items listed and 40%+ reserved</div></div></div>
-    <div class="ph"><div class="bx"><small>Mar–May 2027</small><b>📱 MVP app</b><div class="go">Go if an operator agrees to a paid summer pilot</div></div></div>
-    <div class="ph"><div class="bx"><small>Jun–Aug 2027</small><b>☀️ Summer move-out</b><div class="go">Go if the operator signs a per-room contract</div></div></div>
-  </div>
-
-  <h3 style="margin:48px 0 16px">What I learned</h3>
+<section id="learned" class="alt"><div class="wrap">
+  <div class="head"><span class="step">4 · Why it matters now</span><h2>What it gave me as a product person</h2></div>
   <div class="g3">
-    <div class="lr"><i>🤝</i><b>Combine, don't compete</b><p>Connect the WhatsApp groups instead of asking people to leave them.</p></div>
-    <div class="lr"><i>⚖️</i><b>Trust isn't revenue</b><p>The €1 hold builds trust. Operators are the real customer.</p></div>
-    <div class="lr"><i>🪜</i><b>Plan for the unclaimed</b><p>The fallback ladder is what makes the waste story honest.</p></div>
+    <div class="lr reveal"><i>🤝</i><b>I speak engineer</b><p>I know how software is built and shipped, so I talk with developers in their language.</p></div>
+    <div class="lr reveal"><i>🚦</i><b>I think about release risk</b><p>I plan launches knowing what can break, and how to test it first.</p></div>
+    <div class="lr reveal"><i>🛡️</i><b>Reliability is a feature</b><p>Customers notice when a service is down. Keeping it up is part of the product.</p></div>
   </div>
-
-  <details><summary>Sources</summary><ul>
-    <li>Nuffic: International students in the Netherlands 2026</li><li>ICEF Monitor: first-ever decrease in foreign enrolment</li><li>Landelijke Monitor Studentenhuisvesting 2025</li><li>Rijksoverheid: nearly 5,000 new student homes in 2025</li><li>IamExpat: student housing shortage grows</li><li>DUWO: accommodation for 9,200 students</li><li>Luntero: SSH and The Fizz</li><li>Erasmus Magazine: dumped bulky waste</li><li>Groningen council: SSH bulky-waste pilot</li><li>VRT: Leuven collection points for students</li><li>Villanova, UCL, Boston University: move-out waste</li><li>Marktplaats: The Marktplaats effect</li>
-  </ul></details>
-  <p class="note" style="margin-top:18px">Concept case study, November 2026. Estimates and all revenue figures are my own assumptions. Housing providers are named for context only; no partnership is implied. The app screen is illustrative.</p>
-  <div class="btns" style="margin-top:20px"><a class="btn p" href="../beyond-work/">← More of my own projects</a><a class="btn" href="../">Portfolio home</a></div>
+  <p class="note" style="margin-top:22px">Diagrams are simplified illustrations. No company systems, code or data are shown.</p>
+  <div class="btns" style="margin-top:18px"><a class="btn p" href="../health-insurance/">Next: my work at PolicyBazaar →</a><a class="btn" href="../">Portfolio home</a></div>
 </div></section>
 </main>
 <footer><div class="wrap">© 2026 Rushali Bhattarai · धन्यवाद, thank you for visiting</div></footer>
 <script>
-document.querySelectorAll('.mt[data-p]').forEach(m=>{const p=+m.dataset.p,c=2*Math.PI*34;
-  m.insertAdjacentHTML('afterbegin',`<svg class="ring" viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="34" fill="none" stroke="#EAF5EF" stroke-width="10"/><circle class="arc" cx="42" cy="42" r="34" fill="none" stroke="#2E7D5B" stroke-width="10" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c}" transform="rotate(-90 42 42)" data-to="${c*(1-p/100)}" style="transition:stroke-dashoffset 1.2s ease"/></svg>`)});
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('.arc').forEach(a=>a.style.strokeDashoffset=a.dataset.to);io.unobserve(e.target)}}),{threshold:.15});
-document.querySelectorAll('.reveal,.vis,#mts').forEach(el=>{if(!el.classList.contains('reveal')&&!el.id)el.classList.add('reveal');io.observe(el)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+// pipeline: light up steps one after another
+const steps=[...document.querySelectorAll('#pipe .ps')];let k=0;
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(()=>{steps.forEach((s,i)=>{s.classList.toggle('on',i===k);s.classList.toggle('ok',i<k)});k=(k+1)%(steps.length+1)},900)}
+else steps.forEach(s=>s.classList.add('ok'));
 </script>
 </body>
 </html>
